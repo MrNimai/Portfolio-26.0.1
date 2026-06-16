@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Nimai Rahman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><span class="brand-mark">NR</span><span>Nimai Rahman</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a class="nav-cta" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero compact">
+      <div class="container">
+        <span class="eyebrow">Projects</span>
+        <h1>Frontend projects with purpose, constraints, and lessons learned.</h1>
+        <p>These projects are written as practical case studies, because a good portfolio should show more than screenshots. It should explain the decisions behind the interface.</p>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Featured Projects</span>
+          <h2>Three builds that show my current frontend direction</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" alt="Analytics dashboard interface">
+            <div class="project-body">
+              <span class="tag">HTML CSS JavaScript</span>
+              <h3>InsightBoard Analytics</h3>
+              <p>A dashboard interface designed for scanning numbers quickly without overwhelming the user.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop" alt="SaaS landing page on devices">
+            <div class="project-body">
+              <span class="tag">Responsive Landing Page</span>
+              <h3>LaunchNest SaaS Page</h3>
+              <p>A polished marketing page that turns product benefits into clear sections and strong calls to action.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1200&auto=format&fit=crop" alt="Ecommerce interface">
+            <div class="project-body">
+              <span class="tag">Interactive Product UI</span>
+              <h3>CraftCart Product Detail</h3>
+              <p>A product detail page focused on trust, purchase clarity, mobile usability, and interaction states.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Project Case Studies</span>
+          <h2>Detailed breakdowns</h2>
+          <p>Each case study covers the overview, problem, solution, features, technologies, challenges, and lessons learned.</p>
+        </div>
+
+        <article class="case-study" id="insightboard">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" alt="Dashboard charts and analytics">
+          </div>
+          <div class="case-content">
+            <span class="tag">Case Study 01</span>
+            <h2>InsightBoard Analytics</h2>
+            <div class="case-grid">
+              <div><h3>Overview</h3><p>A frontend dashboard concept for tracking sales, traffic, and conversion metrics in one clean workspace.</p></div>
+              <div><h3>Problem</h3><p>Dashboards often become visually busy. The challenge was to show several data groups while keeping the page readable.</p></div>
+              <div><h3>Solution</h3><p>I used a card-based layout, grouped metrics by priority, and created clear contrast between summary numbers, tables, and chart areas.</p></div>
+              <div><h3>Features</h3><p>Metric cards, status labels, responsive table, chart placeholders, filter toolbar, and activity summary.</p></div>
+              <div><h3>Technologies</h3><p>HTML5, CSS Grid, Flexbox, JavaScript DOM updates, responsive media queries.</p></div>
+              <div><h3>Challenges</h3><p>The hardest part was keeping the table useful on smaller screens without forcing cramped columns.</p></div>
+              <div><h3>Lessons Learned</h3><p>Dashboards need strict spacing rules and content priority. Without that, every section competes for attention.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study" id="launchnest">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?q=80&w=1200&auto=format&fit=crop" alt="Startup product planning workspace">
+          </div>
+          <div class="case-content">
+            <span class="tag">Case Study 02</span>
+            <h2>LaunchNest SaaS Page</h2>
+            <div class="case-grid">
+              <div><h3>Overview</h3><p>A SaaS landing page for a fictional productivity tool, built to practice conversion-focused frontend sections.</p></div>
+              <div><h3>Problem</h3><p>The page needed to explain value quickly while still feeling premium and not overloaded with marketing blocks.</p></div>
+              <div><h3>Solution</h3><p>I created a strong hero, clear feature cards, workflow section, pricing comparison, FAQ, and repeated CTA placement.</p></div>
+              <div><h3>Features</h3><p>Hero layout, feature grid, testimonial quote, pricing cards, FAQ accordion concept, sticky-style CTA rhythm.</p></div>
+              <div><h3>Technologies</h3><p>Semantic HTML, custom CSS, responsive Grid, JavaScript-ready FAQ structure.</p></div>
+              <div><h3>Challenges</h3><p>Balancing visual polish with simple code was the key challenge. I avoided decorative overload and focused on readable sections.</p></div>
+              <div><h3>Lessons Learned</h3><p>A landing page works better when every section answers a different buyer question instead of repeating the same message.</p></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-study" id="craftcart">
+          <div class="case-media">
+            <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?q=80&w=1200&auto=format&fit=crop" alt="Online shopping checkout experience">
+          </div>
+          <div class="case-content">
+            <span class="tag">Case Study 03</span>
+            <h2>CraftCart Product Detail</h2>
+            <div class="case-grid">
+              <div><h3>Overview</h3><p>A product detail page concept focused on helping users inspect a product and confidently move toward purchase.</p></div>
+              <div><h3>Problem</h3><p>Product pages can hide important information below the fold or make mobile selection controls difficult to use.</p></div>
+              <div><h3>Solution</h3><p>I placed product media, price, variants, trust badges, delivery details, and CTA controls in a clear responsive order.</p></div>
+              <div><h3>Features</h3><p>Image gallery concept, variant buttons, quantity controls, sticky summary idea, trust row, and product specification cards.</p></div>
+              <div><h3>Technologies</h3><p>HTML, CSS, JavaScript interaction planning, responsive layout, accessible button states.</p></div>
+              <div><h3>Challenges</h3><p>The mobile layout required careful ordering so users see the purchase action without losing product context.</p></div>
+              <div><h3>Lessons Learned</h3><p>Commerce UI is about reducing hesitation. Small labels, visible states, and clear hierarchy matter a lot.</p></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container two-column">
+        <div>
+          <span class="section-kicker">Development Process</span>
+          <h2>How I approach each new build</h2>
+          <p class="lead">I begin with the user task, then map the sections, build a stable structure, style with a reusable system, and test common screen widths before calling a project complete.</p>
+        </div>
+        <div class="check-list">
+          <div><i class="fa-solid fa-check"></i><span>Plan content before styling.</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Build mobile and desktop layouts intentionally.</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Keep components consistent across sections.</span></div>
+          <div><i class="fa-solid fa-check"></i><span>Review hover, focus, form, and empty states.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Future Project Ideas</span>
+          <h2>What I want to build next</h2>
+        </div>
+        <div class="cards-3">
+          <article class="feature-card"><i class="fa-solid fa-calendar-check"></i><h3>Booking Interface</h3><p>A responsive appointment booking flow with validation, time selection, and confirmation states.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-database"></i><h3>API Project</h3><p>A JavaScript interface that fetches external data and displays it with loading, empty, and error states.</p></article>
+          <article class="feature-card"><i class="fa-solid fa-chart-simple"></i><h3>Finance Tracker</h3><p>A small dashboard for tracking expenses, categories, totals, and local browser storage.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="index.html"><span class="brand-mark">NR</span><span>Nimai Rahman</span></a>
+      <p>(c) 2026 Nimai Rahman. Frontend Web Developer Portfolio.</p>
+    </div>
+  </footer>
+</body>
+</html>
